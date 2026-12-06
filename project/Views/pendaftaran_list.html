@@ -1,0 +1,29 @@
+<section class="card">
+    <div class="card-header">
+        <div>
+            <h1>Daftar Pendaftaran Tiket</h1>
+            <p class="subtitle">Total transaksi terdaftar: <strong>{{total_data}}</strong></p>
+        </div>
+        <a href="index.php?entity=pendaftaran&action=create" class="btn btn-primary">+ Tambah Pendaftaran</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Peserta</th>
+                    <th>Event</th>
+                    <th>Jumlah</th>
+                    <th>Total Bayar</th>
+                    <th>Status</th>
+                    <th>Tanggal</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{rows}}
+            </tbody>
+        </table>
+    </div>
+</section>

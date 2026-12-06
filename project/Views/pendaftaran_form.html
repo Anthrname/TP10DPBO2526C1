@@ -1,0 +1,48 @@
+<section class="card form-card">
+    <div class="card-header">
+        <h1>{{form_title}}</h1>
+        <a href="index.php?entity=pendaftaran" class="btn btn-secondary">&larr; Kembali</a>
+    </div>
+
+    <form action="{{form_action}}" method="POST" class="form-grid">
+        <div class="form-group">
+            <label for="id_event">Pilih Event</label>
+            <select name="id_event" id="id_event" required>
+                <option value="">-- Pilih Event --</option>
+                {{event_options}}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="id_peserta">Pilih Peserta</label>
+            <select name="id_peserta" id="id_peserta" required>
+                <option value="">-- Pilih Peserta --</option>
+                {{peserta_options}}
+            </select>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="jumlah_tiket">Jumlah Tiket</label>
+                <input type="number" name="jumlah_tiket" id="jumlah_tiket" min="1" value="{{jumlah_tiket}}" required>
+            </div>
+
+            <div class="form-group">
+                <label for="status_pembayaran">Status Pembayaran</label>
+                <select name="status_pembayaran" id="status_pembayaran" required>
+                    {{status_options}}
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="tanggal_daftar">Tanggal Daftar</label>
+            <input type="date" name="tanggal_daftar" id="tanggal_daftar" value="{{tanggal_daftar}}" required>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">{{submit_label}}</button>
+            <a href="index.php?entity=pendaftaran" class="btn btn-secondary">Batal</a>
+        </div>
+    </form>
+</section>

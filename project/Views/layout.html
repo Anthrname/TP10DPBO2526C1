@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}} - EventTix MVVM</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.php" class="brand">
+                <span class="brand-icon">&#127915;</span>
+                <span>Event<strong>Tix</strong></span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.php?entity=pendaftaran" class="{{active_pendaftaran}}">Pendaftaran</a>
+                <a href="index.php?entity=event" class="{{active_event}}">Event</a>
+                <a href="index.php?entity=peserta" class="{{active_peserta}}">Peserta</a>
+                <a href="index.php?entity=kategori" class="{{active_kategori}}">Kategori</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        {{content}}
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Sistem Manajemen Event &amp; Tiket &bull; Arsitektur MVVM PHP Native (Pure HTML View)</p>
+        </div>
+    </footer>
+</body>
+</html>

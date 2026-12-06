@@ -1,0 +1,28 @@
+<section class="card">
+    <div class="card-header">
+        <div>
+            <h1>Daftar Event</h1>
+            <p class="subtitle">Total event tersedia: <strong>{{total_data}}</strong></p>
+        </div>
+        <a href="index.php?entity=event&action=create" class="btn btn-primary">+ Tambah Event</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Event &amp; Kategori</th>
+                    <th>Tanggal</th>
+                    <th>Lokasi</th>
+                    <th>Harga Tiket</th>
+                    <th>Kuota</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{rows}}
+            </tbody>
+        </table>
+    </div>
+</section>

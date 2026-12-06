@@ -1,0 +1,25 @@
+<section class="card">
+    <div class="card-header">
+        <div>
+            <h1>Daftar Kategori Event</h1>
+            <p class="subtitle">Total kategori: <strong>{{total_data}}</strong></p>
+        </div>
+        <a href="index.php?entity=kategori&action=create" class="btn btn-primary">+ Tambah Kategori</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Kategori</th>
+                    <th>Deskripsi</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{rows}}
+            </tbody>
+        </table>
+    </div>
+</section>
