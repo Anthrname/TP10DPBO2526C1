@@ -1,5 +1,10 @@
 # Tugas Praktikum 10 DPBO — Sistem Manajemen Event & Tiket (MVVM PHP Native)
 
+## JANJI
+> Saya **Najib Nurohman** dengan NIM **2509653** mengerjakan **Tugas Praktikum 10** dalam mata kuliah **Desain Pemrograman Berorientasi Objek (DPBO)** untuk keberkahan-Nya maka saya tidak akan melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
+
+---
+
 Aplikasi web **Sistem Manajemen Event & Tiket (EventTix)** berbasis **PHP Native** dengan pola arsitektur **Model-View-ViewModel (MVVM)** menggunakan **Pure HTML View** (`Views/*.html` tanpa tag `<?php ... ?>`) dan data binding di ViewModel melalui `file_get_contents()`, `str_replace()`, serta sanitasi `htmlspecialchars()`.
 
 ## Struktur Repository
